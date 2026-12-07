@@ -1,1 +1,1502 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aura Cycle - Privacy Policy & Medical Disclaimer</title>
+  <style>
+    :root {
+      --primary: #8b5cf6;
+      --primary-dark: #6d28d9;
+      --primary-soft: #f5f3ff;
+      --accent: #ec4899;
+      --text-main: #1f2937;
+      --text-muted: #6b7280;
+      --border: #e5e7eb;
+      --card-bg: #ffffff;
+      --bg: #f8fafc;
+      --warning-bg: #fffbeb;
+      --warning-border: #fde68a;
+      --warning-text: #92400e;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+      color: var(--text-main);
+      background-color: var(--bg);
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      border-radius: 16px;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.02);
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    header {
+      background: linear-gradient(135deg, #7c3aed 0%, #ec4899 100%);
+      color: white;
+      padding: 2.5rem 2rem;
+      text-align: center;
+    }
+
+    .app-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(8px);
+      padding: 0.35rem 1rem;
+      border-radius: 9999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.4rem;
+    }
+
+    header p {
+      font-size: 1rem;
+      opacity: 0.9;
+    }
+
+    /* Language Switcher Tabs */
+    .nav-tabs-wrapper {
+      background: #faf5ff;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .nav-tabs {
+      display: flex;
+      gap: 0.5rem;
+      padding: 0.75rem 1.5rem;
+      overflow-x: auto;
+      scrollbar-width: thin;
+    }
+
+    .tab-btn {
+      appearance: none;
+      border: 1px solid transparent;
+      background: transparent;
+      padding: 0.5rem 1.1rem;
+      border-radius: 9999px;
+      font-size: 0.9rem;
+      font-weight: 650;
+      color: #6b7280;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .tab-btn:hover {
+      color: var(--primary-dark);
+      background: #ede9fe;
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      color: white;
+      box-shadow: 0 4px 6px -1px rgba(124, 58, 237, 0.25);
+    }
+
+    /* Content Area */
+    .content {
+      padding: 2.5rem 2rem;
+    }
+
+    .lang-section {
+      display: none;
+      animation: fadeIn 0.25s ease-in-out;
+    }
+
+    .lang-section.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .doc-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .doc-title {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .update-date {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      background: #f3f4f6;
+      padding: 0.25rem 0.75rem;
+      border-radius: 6px;
+    }
+
+    .policy-section {
+      margin-bottom: 1.75rem;
+    }
+
+    .policy-section h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #374151;
+      margin-bottom: 0.6rem;
+      display: flex;
+      align-items: baseline;
+      gap: 0.4rem;
+    }
+
+    .policy-section p {
+      color: #4b5563;
+      font-size: 0.96rem;
+      line-height: 1.7;
+    }
+
+    /* Highlight Banner for Medical Disclaimer */
+    .disclaimer-box {
+      background-color: var(--warning-bg);
+      border-left: 4px solid #f59e0b;
+      border-top: 1px solid var(--warning-border);
+      border-right: 1px solid var(--warning-border);
+      border-bottom: 1px solid var(--warning-border);
+      padding: 1.25rem;
+      border-radius: 0 10px 10px 0;
+      margin: 1.75rem 0;
+    }
+
+    .disclaimer-box h2 {
+      color: var(--warning-text);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 1.05rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .disclaimer-box p {
+      color: #78350f;
+      font-size: 0.94rem;
+      line-height: 1.6;
+    }
+
+    /* Local-first Badge Highlight */
+    .local-highlight {
+      background: #eff6ff;
+      border-left: 4px solid #3b82f6;
+      padding: 1.25rem;
+      border-radius: 0 10px 10px 0;
+      margin: 1.75rem 0;
+      border-top: 1px solid #dbeafe;
+      border-right: 1px solid #dbeafe;
+      border-bottom: 1px solid #dbeafe;
+    }
+
+    .local-highlight h2 {
+      color: #1e40af;
+      margin-bottom: 0.5rem;
+    }
+
+    .local-highlight p {
+      color: #1e3a8a;
+    }
+
+    /* Contact Card */
+    .contact-card {
+      background: var(--primary-soft);
+      border: 1px solid #ddd6fe;
+      border-radius: 12px;
+      padding: 1.25rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .contact-card div h3 {
+      font-size: 1rem;
+      color: var(--primary-dark);
+      margin-bottom: 0.2rem;
+    }
+
+    .contact-card div p {
+      font-size: 0.88rem;
+      color: #5b21b6;
+    }
+
+    .contact-card a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: var(--primary);
+      color: white;
+      text-decoration: none;
+      padding: 0.55rem 1.2rem;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: background 0.2s;
+    }
+
+    .contact-card a:hover {
+      background: var(--primary-dark);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.5rem 2rem;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      background: #fafafa;
+    }
+
+    @media (max-width: 640px) {
+      body {
+        padding: 0;
+      }
+      .container {
+        border-radius: 0;
+        border: none;
+      }
+      header {
+        padding: 2rem 1.25rem;
+      }
+      header h1 {
+        font-size: 1.6rem;
+      }
+      .content {
+        padding: 1.5rem 1.25rem;
+      }
+      .contact-card {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    /* Navigation Quick Jump Links within Document */
+    .quick-jump-nav {
+      display: flex;
+      gap: 0.75rem;
+      margin-bottom: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .quick-jump-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.5rem 1rem;
+      background: #f5f3ff;
+      border: 1px solid #ddd6fe;
+      border-radius: 9999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: #6d28d9;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .quick-jump-btn:hover {
+      background: #ede9fe;
+      transform: translateY(-1px);
+    }
+
+    .quick-jump-btn.active-sub {
+      background: #8b5cf6;
+      color: white;
+      border-color: #8b5cf6;
+    }
+
+    /* User Manual Styles */
+    .manual-divider {
+      border: 0;
+      height: 1px;
+      background: linear-gradient(to right, transparent, var(--border), transparent);
+      margin: 3rem 0 2.5rem 0;
+    }
+
+    .manual-header-box {
+      background: linear-gradient(135deg, rgba(139, 92, 246, 0.08) 0%, rgba(236, 72, 153, 0.08) 100%);
+      border: 1px solid #e9d5ff;
+      border-radius: 16px;
+      padding: 1.6rem;
+      margin-bottom: 2rem;
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+    }
+
+    .manual-header-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.7rem;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(139, 92, 246, 0.25);
+    }
+
+    .manual-header-text h3 {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin-bottom: 0.25rem;
+      letter-spacing: -0.01em;
+    }
+
+    .manual-header-text p {
+      font-size: 0.94rem;
+      color: var(--text-muted);
+    }
+
+    .manual-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem 1.75rem;
+      margin-bottom: 1.6rem;
+      box-shadow: 0 3px 6px -1px rgba(0, 0, 0, 0.03);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .manual-card:hover {
+      border-color: #c4b5fd;
+      box-shadow: 0 6px 16px -2px rgba(124, 58, 237, 0.08);
+    }
+
+    .manual-card-title {
+      font-size: 1.18rem;
+      font-weight: 750;
+      color: #111827;
+      margin-bottom: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+    }
+
+    .manual-card-title .step-number {
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: white;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+
+    .manual-card-title .badge-pill {
+      font-size: 0.75rem;
+      font-weight: 650;
+      padding: 0.25rem 0.65rem;
+      border-radius: 9999px;
+      background: #f5f3ff;
+      color: var(--primary-dark);
+      border: 1px solid #e9d5ff;
+    }
+
+    .manual-substep {
+      margin-top: 1.1rem;
+      padding-left: 1.1rem;
+      border-left: 3px solid #ddd6fe;
+    }
+
+    .manual-substep h4 {
+      font-size: 1rem;
+      font-weight: 650;
+      color: #374151;
+      margin-bottom: 0.3rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .manual-substep p {
+      font-size: 0.93rem;
+      color: #4b5563;
+      line-height: 1.65;
+    }
+
+    .manual-substep ul {
+      margin: 0.5rem 0 0.5rem 1.25rem;
+      color: #4b5563;
+      font-size: 0.93rem;
+    }
+
+    .manual-substep li {
+      margin-bottom: 0.35rem;
+      line-height: 1.6;
+    }
+
+    .highlight-pill {
+      display: inline-block;
+      background: #fdf2f8;
+      border: 1px solid #fbcfe8;
+      color: #be185d;
+      font-weight: 600;
+      font-size: 0.82rem;
+      padding: 0.15rem 0.5rem;
+      border-radius: 6px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <span class="app-badge">Aura Cycle</span>
+      <h1>Aura Cycle • Privacy & Official User Guide</h1>
+      <p>Políticas de Privacidad, Términos y Manual de Usuario Oficial</p>
+    </header>
+
+    <div class="nav-tabs-wrapper">
+      <nav class="nav-tabs" aria-label="Language selection">
+        <button class="tab-btn active" onclick="switchLang('es')">🇪🇸 Español</button>
+        <button class="tab-btn" onclick="switchLang('en')">🇬🇧 English</button>
+        <button class="tab-btn" onclick="switchLang('fr')">🇫🇷 Français</button>
+        <button class="tab-btn" onclick="switchLang('it')">🇮🇹 Italiano</button>
+        <button class="tab-btn" onclick="switchLang('pt')">🇵🇹 Português</button>
+      </nav>
+    </div>
+
+    <main class="content">
+
+      <!-- ================= 1. ESPAÑOL ================= -->
+      <section id="lang-es" class="lang-section active">
+        <div class="doc-meta">
+          <h2 class="doc-title">POLÍTICA DE PRIVACIDAD DE AURA CYCLE</h2>
+          <span class="update-date">Última actualización: 5 de octubre de 2026</span>
+        </div>
+
+        <!-- JUMP TO MANUAL NAVIGATION -->
+        <div class="quick-jump-nav">
+          <a href="#politica-es" class="quick-jump-btn">📜 Política y Términos</a>
+          <a href="#manual-es" class="quick-jump-btn active-sub">📖 Manual de Usuario Oficial</a>
+        </div>
+
+        <div id="politica-es"></div>
+
+
+        <div class="policy-section">
+          <h2>1. Introducción y Compromiso de Privacidad</h2>
+          <p>Aura Cycle ("nosotros", "la aplicación") está diseñada con un principio fundamental de privacidad: tus datos de salud te pertenecen exclusivamente a ti. Esta Política de Privacidad explica cómo tratamos tu información al utilizar nuestra aplicación móvil.</p>
+        </div>
+
+        <div class="policy-section local-highlight">
+          <h2>2. Almacenamiento Local de Datos (Arquitectura Local-First)</h2>
+          <p>Todos los datos personales y de salud que registras en Aura Cycle —incluyendo fechas de periodos menstruales, duración de ciclos, síntomas físicos, estados de ánimo y notas personales— se procesan y almacenan únicamente de forma local en la memoria interna de tu dispositivo. No recopilamos, transmitimos, sincronizamos ni alojamos tu información íntima de salud en servidores externos ni bases de datos en la nube.</p>
+        </div>
+
+        <div class="policy-section">
+          <h2>3. Datos Financieros y Suscripciones</h2>
+          <p>La gestión de compras, periodos de prueba gratuita y suscripciones anuales se realiza exclusivamente a través de la pasarela oficial de Google Play Billing. Nosotros no recopilamos ni tenemos acceso a los números de tus tarjetas bancarias ni a credenciales de pago. Dicha información es procesada de forma segura y directa por Google LLC conforme a sus propias políticas de privacidad.</p>
+        </div>
+
+        <div class="policy-section">
+          <h2>4. Permisos del Dispositivo</h2>
+          <p>La aplicación solicita únicamente los permisos estrictamente necesarios para su funcionamiento:</p>
+          <p style="margin-top: 0.5rem;"><strong>Notificaciones y Alarmas Exactas:</strong> Se emplean de forma local para enviarte recordatorios sobre fases estimadas de tu ciclo a la hora configurada por ti. No se usan para telemetría ni rastreo publicitario.</p>
+        </div>
+
+        <div class="disclaimer-box">
+          <h2>⚠️ 5. Aviso Médico Legal (Disclaimer)</h2>
+          <p>Aura Cycle es una herramienta informática y educativa para el seguimiento personal del bienestar menstrual. Las predicciones sobre ovulación, fertilidad y fases son estimaciones estadísticas y no constituyen asesoramiento médico ni deben utilizarse como método anticonceptivo. Consulta siempre a un profesional de la salud calificado.</p>
+        </div>
+
+        <div class="contact-card">
+          <div>
+            <h3>6. Contacto</h3>
+            <p>Si tienes preguntas respecto a esta política o al funcionamiento de la app, contáctanos:</p>
+          </div>
+          <a href="mailto:soporte@darcomuruapan.com">soporte@darcomuruapan.com</a>
+        </div>
+
+        <!-- ================= SECCIÓN: MANUAL DE USUARIO (ESPAÑOL) ================= -->
+        <hr class="manual-divider">
+
+        <div id="manual-es" class="manual-header-box">
+          <div class="manual-header-icon">📖</div>
+          <div class="manual-header-text">
+            <h3>Manual de Usuario Oficial</h3>
+            <p>Guía paso a paso para dominar todas y cada una de las opciones de AuraCycle en orden de aparición.</p>
+          </div>
+        </div>
+
+        <!-- 1. ASISTENTE INICIAL -->
+        <div class="manual-card">
+          <div class="manual-card-title">
+            <span class="step-number">1</span>
+            <span>Asistente Inicial de Configuración</span>
+            <span class="badge-pill">Primer Uso</span>
+          </div>
+          <p>Al abrir la aplicación por primera vez, este asistente te guiará para calibrar las predicciones según tu fisiología única:</p>
+
+          <div class="manual-substep">
+            <h4>Paso 1: Bienvenida y Privacidad Local-First</h4>
+            <p>Se te presenta el principio fundamental de AuraCycle: <strong>cero servidores y cero nube</strong>. Todos tus registros íntimos de salud se encriptan y se guardan exclusivamente en la memoria de tu dispositivo.</p>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Paso 2: Elección de tu Objetivo Principal</h4>
+            <p>Selecciona tu propósito actual entre tres opciones:</p>
+            <ul>
+              <li><strong>Seguimiento del ciclo:</strong> Conoce tu ritmo biológico y prevé con exactitud tu próximo periodo.</li>
+              <li><strong>Búsqueda de embarazo:</strong> Identifica con máxima claridad tu ventana fértil y el día de ovulación.</li>
+              <li><strong>Monitoreo de síntomas y salud:</strong> Monitorea cambios de energía, humor y bienestar hormonal.</li>
+            </ul>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Paso 3: Duración Promedio del Ciclo</h4>
+            <p>Usa el selector interactivo para indicar cuántos días transcurren habitualmente entre el primer día de un periodo y el siguiente (rango saludable de 21 a 45 días, 28 días por defecto).</p>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Paso 4: Duración del Periodo Menstrual</h4>
+            <p>Define la cantidad típica de días que dura tu sangrado (entre 3 y 10 días, comúnmente 5 días). La app valida biológicamente este dato para evitar incoherencias con tu ovulación.</p>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Paso 5: Registro de Edad y Etapa Biológica</h4>
+            <p>Indica tu edad actual (entre 12 y 60 años). Con este dato, AuraCycle clasifica de inmediato tu etapa vital:</p>
+            <ul>
+              <li><span class="highlight-pill">Adolescencia (12–19 años):</span> Adaptación y maduración del eje hormonal.</li>
+              <li><span class="highlight-pill">Juventud (20–29 años):</span> Máximo potencial ovulatorio y regularidad.</li>
+              <li><span class="highlight-pill">Madurez (30–39 años):</span> Estabilidad hormonal y transición de reserva ovárica.</li>
+              <li><span class="highlight-pill">Perimenopausia (40+ años):</span> Fluctuaciones fisiológicas y transición natural.</li>
+            </ul>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Paso 6: Fecha de tu Último Periodo</h4>
+            <p>Selecciona en el calendario el día exacto en que comenzó tu última menstruación. A partir de este momento, tus predicciones quedan activas y personalizadas.</p>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Paso 7: Acceso y Prueba Gratuita</h4>
+            <p>Descubre las características completas de AuraCycle Premium con acceso a 7 días de prueba sin compromiso, o continúa directamente a tu pantalla principal.</p>
+          </div>
+        </div>
+
+        <!-- 2. PANTALLA PRINCIPAL ("HOY") -->
+        <div class="manual-card">
+          <div class="manual-card-title">
+            <span class="step-number">2</span>
+            <span>Pantalla Principal («Hoy»)</span>
+            <span class="badge-pill">Uso Diario</span>
+          </div>
+          <p>El panel central donde interactúas día a día con tu bienestar:</p>
+
+          <div class="manual-substep">
+            <h4>Rueda del Ciclo Biológico</h4>
+            <p>Un círculo interactivo que te muestra el <strong>Día del ciclo</strong> y la <strong>Fase actual</strong>:</p>
+            <ul>
+              <li><strong>Fase Menstrual:</strong> Días de sangrado, renovación uterina y descanso.</li>
+              <li><strong>Fase Folicular:</strong> Elevación de estrógenos, incremento de vitalidad y concentración.</li>
+              <li><strong>Ventana Fértil y Ovulación:</strong> Días con mayor probabilidad biológica de concepción.</li>
+              <li><strong>Fase Lútea:</strong> Dominio de progesterona, calma emocional y autocuidado previo a la regla.</li>
+              <li><strong>Modo Pausa:</strong> Despliega un mensaje sereno de bienestar cuando estás embarazada o en pausa.</li>
+            </ul>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Mensaje Predictivo y Cuenta Regresiva</h4>
+            <p>Te comunica de forma amigable cuántos días faltan para tu próximo periodo (ej. <em>"Tu periodo inicia en 4 días"</em> o <em>"Hoy es tu día de ovulación"</em>).</p>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Botón «Hoy empezó mi periodo»</h4>
+            <p>Si tu regla se adelanta o se retrasa, presiona este botón para confirmar el inicio de tu sangrado. La app cerrará el ciclo anterior y recalculará automáticamente tu nuevo promedio dinámico y todas las fases venideras.</p>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Registro Rápido Diario</h4>
+            <p>Tres botones táctiles para registrar cómo te sientes en segundos:</p>
+            <ul>
+              <li><strong>💧 Flujo:</strong> Registra la intensidad (Ninguno, Manchado leve, Ligero, Medio o Abundante).</li>
+              <li><strong>✏️ Síntomas:</strong> Elige entre cólicos, dolor de cabeza, sensibilidad en senos, fatiga, acné, hinchazón, etc.</li>
+              <li><strong>😊 Ánimo:</strong> Selecciona tus emociones (Feliz, Tranquila, Con energía, Sensible, Ansiosa, Irritable o Cansada).</li>
+            </ul>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Tarjeta de Sabiduría Hormonal</h4>
+            <p>Explicación médica comprensible de cómo se comunican tus hormonas con tu cuerpo hoy, adaptada específicamente a tu edad y a la fase que estás transitando.</p>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Consejos según tu Objetivo</h4>
+            <p>Sugerencias prácticas de nutrición, ejercicio y descanso de acuerdo a tu meta seleccionada (Seguimiento, Embarazo o Síntomas).</p>
+          </div>
+        </div>
+
+        <!-- 3. CALENDARIO E HISTORIAL -->
+        <div class="manual-card">
+          <div class="manual-card-title">
+            <span class="step-number">3</span>
+            <span>Pantalla de Calendario e Historial</span>
+            <span class="badge-pill">Navegación</span>
+          </div>
+          <p>Accesible en cualquier momento desde la barra inferior de navegación:</p>
+
+          <div class="manual-substep">
+            <h4>Vista Mensual Cromática</h4>
+            <p>Un calendario completo codificado por colores suaves que diferencian claramente los días menstruales, la ventana de fertilidad proyectada y el día previsto de ovulación.</p>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Registro y Consulta de Fechas Pasadas</h4>
+            <p>Toca cualquier día del mes para ver los síntomas que anotaste o registrar datos que hayas olvidado ingresar con anterioridad.</p>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Historial de Ciclos Completados</h4>
+            <p>Permite examinar la duración exacta de tus ciclos pasados para evaluar la regularidad de tu cuerpo a lo largo de los meses.</p>
+          </div>
+        </div>
+
+        <!-- 4. AJUSTES Y PERSONALIZACIÓN -->
+        <div class="manual-card">
+          <div class="manual-card-title">
+            <span class="step-number">4</span>
+            <span>Pantalla de Ajustes y Personalización</span>
+            <span class="badge-pill">Configuración</span>
+          </div>
+          <p>Accesible pulsando el ícono de engranaje (⚙️) en la esquina superior derecha:</p>
+
+          <div class="manual-substep">
+            <h4>A. Parámetros del Ciclo</h4>
+            <ul>
+              <li><strong>Duración promedio del ciclo:</strong> Ajusta manualmente el promedio cuando lo desees (21 a 45 días).</li>
+              <li><strong>Duración del periodo:</strong> Modifica la cantidad de días de regla con límite biológico inteligente.</li>
+              <li><strong>Edad:</strong> Cambia tu edad en cualquier momento; la app recalibrará tus explicaciones clínicas al instante.</li>
+              <li><strong>Objetivo Principal:</strong> Alterna entre seguimiento, búsqueda de embarazo o control de síntomas.</li>
+              <li><strong>Ciclos irregulares (Interruptor):</strong> Actívalo si tus reglas varían mes con mes. AuraCycle ampliará la ventana fértil de forma adaptativa.</li>
+              <li><strong>Modo Embarazo / Pausa (Interruptor):</strong> Silencia alertas de retraso menstrual durante embarazo, postparto o lactancia, permitiéndote seguir anotando tu bienestar diario.</li>
+            </ul>
+          </div>
+
+          <div class="manual-substep">
+            <h4>B. Notificaciones del Ciclo</h4>
+            <ul>
+              <li><strong>Recordatorio Diario:</strong> Define la hora exacta (ej. 20:00 hrs) para recibir un recordatorio sereno que te invite a registrar tu día.</li>
+              <li><strong>Alarmas de Fases:</strong> Conmuta individualmente las alertas de inicio de periodo, ventana fértil, ovulación y fase lútea.</li>
+              <li><strong>Enviar notificación de prueba:</strong> Pulsa este botón para disparar una notificación real inmediata y comprobar que tu móvil tiene los permisos concedidos.</li>
+            </ul>
+          </div>
+
+          <div class="manual-substep">
+            <h4>C. Suscripción Premium</h4>
+            <ul>
+              <li><strong>Estado actual:</strong> Visualiza si te encuentras en prueba gratuita, plan activo o básico.</li>
+              <li><strong>Actualizar a Premium:</strong> Acceso a planes anuales y suscripciones.</li>
+              <li><strong>Restaurar compras:</strong> Si reinstalaste la app o cambiaste de dispositivo, sincroniza tu compra de Google Play con un solo toque.</li>
+            </ul>
+          </div>
+
+          <div class="manual-substep">
+            <h4>D. Datos y Privacidad</h4>
+            <ul>
+              <li><strong>Exportar reporte médico:</strong> Compila automáticamente tu edad, regularidad, historial de ciclos y frecuencia de síntomas en un reporte claro y compártelo por WhatsApp o correo con tu ginecólogo/a.</li>
+              <li><strong>Borrar todos los datos:</strong> Restablece la app a su estado de fábrica eliminando de forma definitiva todos los registros locales.</li>
+            </ul>
+          </div>
+
+          <div class="manual-substep">
+            <h4>E. Información Legal y Ayuda</h4>
+            <ul>
+              <li><strong>Descargo de responsabilidad médica:</strong> Consulta el aviso médico oficial sobre el uso orientativo de la aplicación.</li>
+              <li><strong>Glosario de Términos Médicos:</strong> Enciclopedia integrada con buscador y filtros sobre hormonas, fases y ginecología.</li>
+              <li><strong>Manual de Usuario:</strong> Enlace directo a esta guía web oficial disponible en cualquier momento.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 2. ENGLISH ================= -->
+      <section id="lang-en" class="lang-section">
+        <div class="doc-meta">
+          <h2 class="doc-title">AURA CYCLE PRIVACY POLICY</h2>
+          <span class="update-date">Last updated: October 5, 2026</span>
+        </div>
+
+        <!-- JUMP TO MANUAL NAVIGATION -->
+        <div class="quick-jump-nav">
+          <a href="#politica-en" class="quick-jump-btn">📜 Policy & Terms</a>
+          <a href="#manual-en" class="quick-jump-btn active-sub">📖 Official User Guide</a>
+        </div>
+
+        <div id="politica-en"></div>
+
+
+        <div class="policy-section">
+          <h2>1. Introduction and Privacy Commitment</h2>
+          <p>Aura Cycle ("we", "the app") is built upon a fundamental privacy principle: your health data belongs exclusively to you. This Privacy Policy outlines how your information is handled when using our mobile application.</p>
+        </div>
+
+        <div class="policy-section local-highlight">
+          <h2>2. Local-First Data Storage</h2>
+          <p>All personal and reproductive health data you log in Aura Cycle—including menstrual period dates, cycle durations, physical symptoms, moods, and personal notes—is processed and stored solely on your device's local memory. We do not collect, transmit, sync, or host your intimate health records on external servers or cloud databases.</p>
+        </div>
+
+        <div class="policy-section">
+          <h2>3. Financial and Subscription Data</h2>
+          <p>All transactions, free trials, and annual subscriptions are processed entirely through the Google Play Billing system. We do not collect, view, or retain your credit card details or payment credentials. All payment processing is securely managed by Google LLC under their privacy standards.</p>
+        </div>
+
+        <div class="policy-section">
+          <h2>4. Device Permissions</h2>
+          <p>The app requests only permissions essential to its core features:</p>
+          <p style="margin-top: 0.5rem;"><strong>Notifications &amp; Exact Alarms:</strong> Used locally on your device to deliver cycle-phase alerts at your chosen time. These are never used for tracking or advertising.</p>
+        </div>
+
+        <div class="disclaimer-box">
+          <h2>⚠️ 5. Medical Disclaimer</h2>
+          <p>Aura Cycle is strictly an educational and self-tracking tool. Cycle predictions, fertile windows, and ovulation estimates are algorithmic approximations and must not be used as contraception or birth control. They do not replace professional medical guidance or clinical diagnosis.</p>
+        </div>
+
+        <div class="contact-card">
+          <div>
+            <h3>6. Contact Us</h3>
+            <p>For inquiries regarding this privacy statement or app operations, contact us:</p>
+          </div>
+          <a href="mailto:soporte@darcomuruapan.com">soporte@darcomuruapan.com</a>
+        </div>
+
+        <!-- ================= SECTION: USER MANUAL (ENGLISH) ================= -->
+        <hr class="manual-divider">
+
+        <div id="manual-en" class="manual-header-box">
+          <div class="manual-header-icon">📖</div>
+          <div class="manual-header-text">
+            <h3>Official User Guide</h3>
+            <p>Step-by-step walkthrough covering every single feature of AuraCycle in order of appearance.</p>
+          </div>
+        </div>
+
+        <!-- 1. SETUP ASSISTANT -->
+        <div class="manual-card">
+          <div class="manual-card-title">
+            <span class="step-number">1</span>
+            <span>Setup Assistant (Onboarding)</span>
+            <span class="badge-pill">First Launch</span>
+          </div>
+          <p>When you first open the app, this friendly wizard helps personalize your predictions:</p>
+
+          <div class="manual-substep">
+            <h4>Step 1: Welcome & Local-First Privacy</h4>
+            <p>Introduces our core foundation: <strong>zero cloud servers and zero tracking</strong>. All your sensitive reproductive health logs are stored and encrypted strictly on your smartphone.</p>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Step 2: Primary Goal Selection</h4>
+            <p>Choose the goal aligned with your current life chapter:</p>
+            <ul>
+              <li><strong>Cycle Tracking:</strong> Learn your body's rhythm and anticipate your next period.</li>
+              <li><strong>Conception / Pregnancy Planning:</strong> Clearly identify your most fertile window and ovulation day.</li>
+              <li><strong>Symptom & Health Tracking:</strong> Monitor hormone shifts, energy levels, and mood patterns.</li>
+            </ul>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Step 3: Average Cycle Length</h4>
+            <p>Set the typical number of days from the first day of one period to the start of the next (healthy physiological range: 21 to 45 days, 28 days default).</p>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Step 4: Period Bleeding Duration</h4>
+            <p>Define how many days your period bleeding usually lasts (3 to 10 days, commonly 5 days). The app enforces biological constraints so your fertile window never overlaps bleeding.</p>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Step 5: Age & Biological Life Stage</h4>
+            <p>Enter your age (12 to 60 years). AuraCycle automatically maps your biological life stage:</p>
+            <ul>
+              <li><span class="highlight-pill">Adolescence (12–19):</span> Maturation of the hypothalamic-pituitary-ovarian axis.</li>
+              <li><span class="highlight-pill">Youth (20–29):</span> Peak ovulatory vitality and biological regular rhythm.</li>
+              <li><span class="highlight-pill">Maturity (30–39):</span> Hormonal balance and ovarian reserve transitions.</li>
+              <li><span class="highlight-pill">Perimenopause (40+):</span> Natural physiological shifts and cycle variations.</li>
+            </ul>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Step 6: First Day of Last Period</h4>
+            <p>Select the exact calendar date when your last menstrual period began. Your cycle phases are calculated from this date forward.</p>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Step 7: Premium Access & Free Trial</h4>
+            <p>Learn about AuraCycle Premium with a 7-day risk-free trial, or proceed directly to start tracking.</p>
+          </div>
+        </div>
+
+        <!-- 2. TODAY SCREEN -->
+        <div class="manual-card">
+          <div class="manual-card-title">
+            <span class="step-number">2</span>
+            <span>Today Screen (Dashboard)</span>
+            <span class="badge-pill">Daily Hub</span>
+          </div>
+          <p>Your central daily wellness cockpit:</p>
+
+          <div class="manual-substep">
+            <h4>Biological Cycle Wheel</h4>
+            <p>An interactive circular visual displaying your <strong>Cycle Day</strong> and current <strong>Biological Phase</strong>:</p>
+            <ul>
+              <li><strong>Menstrual Phase:</strong> Uterine cleansing, shedding, and restorative rest.</li>
+              <li><strong>Follicular Phase:</strong> Rising estrogen, increased physical stamina, and creativity.</li>
+              <li><strong>Fertile Window & Ovulation:</strong> Peak probability of conception and egg release.</li>
+              <li><strong>Luteal Phase:</strong> Progesterone dominance, nesting, and premenstrual self-care.</li>
+              <li><strong>Pause Mode:</strong> Displays an empathetic maternal wellness state when paused.</li>
+            </ul>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Daily Predictive Headline</h4>
+            <p>Clear, empathetic countdown stating days until your next period (e.g., <em>"Period starts in 4 days"</em> or <em>"High fertility window"</em>).</p>
+          </div>
+
+          <div class="manual-substep">
+            <h4>"Period Started Today" Quick Confirmation</h4>
+            <p>If your period arrives unexpectedly early or late, tap this button. AuraCycle instantly starts a new cycle and recalibrates your rolling average and future phase alarms.</p>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Quick Daily Logging</h4>
+            <p>Three fast tap controls:</p>
+            <ul>
+              <li><strong>💧 Flow:</strong> Spotting, Light, Medium, Heavy, or None.</li>
+              <li><strong>✏️ Symptoms:</strong> Cramps, Headache, Breast tenderness, Fatigue, Bloating, Acne, etc.</li>
+              <li><strong>😊 Mood:</strong> Happy, Calm, Energetic, Sensitive, Anxious, Irritable, or Exhausted.</li>
+            </ul>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Hormonal Insight Card</h4>
+            <p>Evidence-based medical summary explaining what your hormones are doing inside your body today based on your age and phase.</p>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Goal-Oriented Advice</h4>
+            <p>Daily wellness and lifestyle tips specifically matched to your current goal.</p>
+          </div>
+        </div>
+
+        <!-- 3. CALENDAR & HISTORY -->
+        <div class="manual-card">
+          <div class="manual-card-title">
+            <span class="step-number">3</span>
+            <span>Calendar & History Screen</span>
+            <span class="badge-pill">Overview</span>
+          </div>
+          <p>Accessed through the bottom navigation bar:</p>
+
+          <div class="manual-substep">
+            <h4>Color-Coded Monthly Grid</h4>
+            <p>A full month view highlighting past periods, projected fertile dates, and estimated ovulation in distinct gentle hues.</p>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Past Date Logging</h4>
+            <p>Tap any previous calendar date to review symptoms or backfill notes you forgot to log.</p>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Cycle History</h4>
+            <p>Review the exact duration of each recorded cycle over time to monitor natural regularity.</p>
+          </div>
+        </div>
+
+        <!-- 4. SETTINGS & CUSTOMIZATION -->
+        <div class="manual-card">
+          <div class="manual-card-title">
+            <span class="step-number">4</span>
+            <span>Settings Screen</span>
+            <span class="badge-pill">Preferences</span>
+          </div>
+          <p>Accessed by tapping the gear icon (⚙️) on the top right:</p>
+
+          <div class="manual-substep">
+            <h4>A. Cycle Parameters</h4>
+            <ul>
+              <li><strong>Average Cycle Length:</strong> Adjust your baseline cycle length (21 to 45 days).</li>
+              <li><strong>Period Duration:</strong> Set your typical bleeding days with smart biological bounds.</li>
+              <li><strong>Age:</strong> Update your age anytime; life stage insights adjust immediately.</li>
+              <li><strong>Primary Goal:</strong> Switch between cycle tracking, conception, or symptom monitoring.</li>
+              <li><strong>Irregular Cycles (Switch):</strong> Enable this if your periods fluctuate, broadening fertile window coverage.</li>
+              <li><strong>Pregnancy / Pause Mode (Switch):</strong> Silences countdowns and period alarms during pregnancy or postpartum while keeping symptom logging available.</li>
+            </ul>
+          </div>
+
+          <div class="manual-substep">
+            <h4>B. Cycle Notifications</h4>
+            <ul>
+              <li><strong>Daily Reminder:</strong> Set an exact evening time (e.g., 20:00) to remember your daily wellbeing check-in.</li>
+              <li><strong>Phase Alarms:</strong> Independently toggle alerts for period start, fertile window, ovulation, and luteal phase.</li>
+              <li><strong>Send Test Notification:</strong> Tap to verify instant device notification delivery and system permissions.</li>
+            </ul>
+          </div>
+
+          <div class="manual-substep">
+            <h4>C. Premium Subscription</h4>
+            <ul>
+              <li><strong>Current Status:</strong> Check your trial, active subscription, or free tier.</li>
+              <li><strong>Upgrade to Premium:</strong> View full yearly plan details.</li>
+              <li><strong>Restore Purchases:</strong> Re-sync your Google Play subscription on new devices with one tap.</li>
+            </ul>
+          </div>
+
+          <div class="manual-substep">
+            <h4>D. Data & Privacy</h4>
+            <ul>
+              <li><strong>Export Clinical Report:</strong> Formats your cycles, symptoms, and health stats into a structured report ready to share with your gynecologist via WhatsApp or email.</li>
+              <li><strong>Clear All Data:</strong> Securely purges all local records from your phone's storage.</li>
+            </ul>
+          </div>
+
+          <div class="manual-substep">
+            <h4>E. Legal Information & Help</h4>
+            <ul>
+              <li><strong>Medical Disclaimer:</strong> Read our clinical advisory statement.</li>
+              <li><strong>Medical Glossary:</strong> Interactive dictionary with search and filters covering hormones, phases, and gynecological terms.</li>
+              <li><strong>User Guide:</strong> Direct link to this complete online manual anytime.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 3. FRANÇAIS ================= -->
+      <section id="lang-fr" class="lang-section">
+        <div class="doc-meta">
+          <h2 class="doc-title">POLITIQUE DE CONFIDENTIALITÉ DE AURA CYCLE</h2>
+          <span class="update-date">Dernière mise à jour : 5 octobre 2026</span>
+        </div>
+
+        <!-- JUMP TO MANUAL NAVIGATION -->
+        <div class="quick-jump-nav">
+          <a href="#politica-fr" class="quick-jump-btn">📜 Confidentialité & Conditions</a>
+          <a href="#manual-fr" class="quick-jump-btn active-sub">📖 Guide de l'utilisatrice</a>
+        </div>
+
+        <div id="politica-fr"></div>
+
+
+        <div class="policy-section">
+          <h2>1. Introduction et engagement de confidentialité</h2>
+          <p>Aura Cycle (« nous », « l'application ») repose sur un principe clair : vos données de santé vous appartiennent exclusivement. Cette Politique de Confidentialité décrit le traitement de vos informations lors de l'utilisation de notre application.</p>
+        </div>
+
+        <div class="policy-section local-highlight">
+          <h2>2. Stockage local des données (Architecture locale)</h2>
+          <p>Toutes les données de santé et de cycle enregistrées dans Aura Cycle (dates des règles, durée des cycles, symptômes physiques, humeurs et notes personnelles) sont traitées et stockées uniquement dans la mémoire locale de votre appareil. Nous ne collectons, ne transmettons et n'hébergeons aucune de vos données intimes sur des serveurs externes ou dans le cloud.</p>
+        </div>
+
+        <div class="policy-section">
+          <h2>3. Données de paiement et abonnements</h2>
+          <p>Les abonnements annuels et les périodes d'essai gratuit sont gérés exclusivement via le système de facturation Google Play. Nous n'avons jamais accès à vos coordonnées bancaires ni à vos cartes de crédit. Ces transactions sont opérées par Google LLC conformément à ses règles de confidentialité.</p>
+        </div>
+
+        <div class="policy-section">
+          <h2>4. Autorisations de l'appareil</h2>
+          <p>L'application requiert uniquement les autorisations indispensables à son fonctionnement :</p>
+          <p style="margin-top: 0.5rem;"><strong>Notifications et alarmes exactes :</strong> Utilisées localement pour programmer des rappels de cycle à l'heure souhaitée, sans aucun suivi publicitaire.</p>
+        </div>
+
+        <div class="disclaimer-box">
+          <h2>⚠️ 5. Avertissement médical</h2>
+          <p>Aura Cycle est un outil d'information et de bien-être personnel. Les prévisions de fertilité et d'ovulation sont des estimations algorithmiques et ne doivent en aucun cas servir de méthode contraceptive. Elles ne remplacent pas l'avis d'un professionnel de santé.</p>
+        </div>
+
+        <div class="contact-card">
+          <div>
+            <h3>6. Contact</h3>
+            <p>Pour toute question concernant vos données, contactez-nous :</p>
+          </div>
+          <a href="mailto:soporte@darcomuruapan.com">soporte@darcomuruapan.com</a>
+        </div>
+
+        <!-- ================= SECTION: GUIDE DE L'UTILISATRICE (FRANÇAIS) ================= -->
+        <hr class="manual-divider">
+
+        <div id="manual-fr" class="manual-header-box">
+          <div class="manual-header-icon">📖</div>
+          <div class="manual-header-text">
+            <h3>Guide Officiel de l'Utilisatrice</h3>
+            <p>Mode d'emploi complet pas à pas couvrant l'intégralité des fonctionnalités d'AuraCycle.</p>
+          </div>
+        </div>
+
+        <!-- 1. ASSISTANT INITIAL -->
+        <div class="manual-card">
+          <div class="manual-card-title">
+            <span class="step-number">1</span>
+            <span>Assistant Initial de Configuration</span>
+            <span class="badge-pill">Premier Démarrage</span>
+          </div>
+          <p>Lors de votre première ouverture, cet assistant calibre vos prévisions hormonales :</p>
+
+          <div class="manual-substep">
+            <h4>Étape 1 : Bienvenue et Confidentialité Locale</h4>
+            <p>Présentation de l'architecture <strong>100 % locale</strong> : aucune donnée dans le cloud, tous vos enregistrements intimes restent chiffrés sur votre smartphone.</p>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Étape 2 : Objectif Principal</h4>
+            <ul>
+              <li><strong>Suivi du cycle :</strong> Anticipez vos prochaines règles et comprenez votre rythme.</li>
+              <li><strong>Conception :</strong> Visualisez nettement votre fenêtre fertile et le jour d'ovulation.</li>
+              <li><strong>Surveillance des symptômes :</strong> Observez l'impact des fluctuations hormonales sur votre humeur et énergie.</li>
+            </ul>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Étape 3 : Durée Moyenne du Cycle</h4>
+            <p>Définissez l'intervalle habituel entre vos règles (plage saine de 21 à 45 jours, 28 jours par défaut).</p>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Étape 4 : Durée des Règles</h4>
+            <p>Indiquez la durée habituelle de vos saignements (3 à 10 jours, généralement 5 jours).</p>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Étape 5 : Âge et Étape Biologique</h4>
+            <p>Votre âge (12 à 60 ans) permet d'identifier votre profil hormonal :</p>
+            <ul>
+              <li><span class="highlight-pill">Adolescence (12–19 ans) :</span> Mise en place de l'axe hormonal.</li>
+              <li><span class="highlight-pill">Jeunesse (20–29 ans) :</span> Vitalité ovulatoire et régularité optimale.</li>
+              <li><span class="highlight-pill">Maturité (30–39 ans) :</span> Équilibre et évolution de la réserve ovarienne.</li>
+              <li><span class="highlight-pill">Périménopause (40+ ans) :</span> Transition naturelle et variations du cycle.</li>
+            </ul>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Étape 6 : Date des Dernières Règles</h4>
+            <p>Indiquez le premier jour de votre cycle le plus récent pour démarrer les calculs.</p>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Étape 7 : Accès Premium et Essai Gratuit</h4>
+            <p>Découvrez AuraCycle Premium avec un essai gratuit de 7 jours sans engagement.</p>
+          </div>
+        </div>
+
+        <!-- 2. ÉCRAN D'ACCUEIL -->
+        <div class="manual-card">
+          <div class="manual-card-title">
+            <span class="step-number">2</span>
+            <span>Écran d'Accueil (« Aujourd'hui »)</span>
+            <span class="badge-pill">Quotidien</span>
+          </div>
+          <p>Votre tableau de bord intime quotidien :</p>
+
+          <div class="manual-substep">
+            <h4>Roue du Cycle Biologique</h4>
+            <p>Indique le jour du cycle et la phase biologique : <em>Menstruelle</em>, <em>Folliculaire</em>, <em>Ovulatoire / Fertile</em>, <em>Lutéale</em> ou <em>Mode Pause</em>.</p>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Compte à Rebours Prédictif</h4>
+            <p>Indique clairement les jours restants avant vos règles ou l'état de votre fertilité.</p>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Bouton « Mes règles ont commencé aujourd'hui »</h4>
+            <p>Recalibre immédiatement le cycle dès l'apparition des saignements pour réajuster la moyenne et toutes les alertes futures.</p>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Enregistrement Rapide</h4>
+            <p>Enregistrez votre <strong>Flux</strong> (spotting, léger, moyen, abondant), vos <strong>Symptômes</strong> et votre <strong>Humeur</strong> en quelques secondes.</p>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Éclairage Hormonal</h4>
+            <p>Conseils médicaux clairs sur ce qui se passe dans votre corps selon votre âge et phase.</p>
+          </div>
+        </div>
+
+        <!-- 3. CALENDRIER -->
+        <div class="manual-card">
+          <div class="manual-card-title">
+            <span class="step-number">3</span>
+            <span>Calendrier et Historique</span>
+            <span class="badge-pill">Consultation</span>
+          </div>
+          <p>Vue mensuelle colorée pour observer règles, fertilité et ovulation, consulter vos notes passées et évaluer la régularité de vos cycles au fil des mois.</p>
+        </div>
+
+        <!-- 4. PARAMÈTRES -->
+        <div class="manual-card">
+          <div class="manual-card-title">
+            <span class="step-number">4</span>
+            <span>Paramètres et Personnalisation</span>
+            <span class="badge-pill">Configuration</span>
+          </div>
+          <div class="manual-substep">
+            <h4>Options principales :</h4>
+            <ul>
+              <li><strong>Paramètres du cycle :</strong> Modification des durées, de l'âge, de l'objectif, activation des <em>Cycles irréguliers</em> ou du <em>Mode Grossesse / Pause</em>.</li>
+              <li><strong>Notifications :</strong> Rappel quotidien programmable, alertes de phase et bouton <em>Envoyer une notification de test</em>.</li>
+              <li><strong>Abonnement :</strong> Gestion du statut et bouton <em>Restaurer les achats</em> Google Play.</li>
+              <li><strong>Données et confidentialité :</strong> <em>Exporter le rapport médical</em> pour votre gynécologue et suppression complète des données.</li>
+              <li><strong>Mentions légales & Aide :</strong> Avertissement médical, Glossaire clinique et lien vers ce <strong>Guide de l'utilisatrice</strong>.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 4. ITALIANO ================= -->
+      <section id="lang-it" class="lang-section">
+        <div class="doc-meta">
+          <h2 class="doc-title">INFORMATIVA SULLA PRIVACY DI AURA CYCLE</h2>
+          <span class="update-date">Ultimo aggiornamento: 5 ottobre 2026</span>
+        </div>
+
+        <!-- JUMP TO MANUAL NAVIGATION -->
+        <div class="quick-jump-nav">
+          <a href="#politica-it" class="quick-jump-btn">📜 Informativa e Termini</a>
+          <a href="#manual-it" class="quick-jump-btn active-sub">📖 Manuale Utente Ufficiale</a>
+        </div>
+
+        <div id="politica-it"></div>
+
+
+        <div class="policy-section">
+          <h2>1. Introduzione e tutela della privacy</h2>
+          <p>Aura Cycle ("noi", "l'applicazione") è progettata garantendo che i tuoi dati di salute appartengano esclusivamente a te. La presente Informativa spiega la gestione delle informazioni durante l'uso dell'app.</p>
+        </div>
+
+        <div class="policy-section local-highlight">
+          <h2>2. Archiviazione locale dei dati</h2>
+          <p>Tutti i dati personali e relativi al ciclo inseriti in Aura Cycle (date delle mestruazioni, durata del ciclo, sintomi, umore e note) sono elaborati e memorizzati esclusivamente nella memoria locale del tuo dispositivo. Non raccogliamo, né trasmettiamo o conserviamo i tuoi dati sanitari su server esterni o piattaforme cloud.</p>
+        </div>
+
+        <div class="policy-section">
+          <h2>3. Pagamenti e abbonamenti</h2>
+          <p>La gestione degli abbonamenti annuali e delle prove gratuite avviene unicamente tramite la piattaforma Google Play Billing. Non abbiamo accesso alle tue carte di credito o coordinate finanziarie, le quali vengono elaborate in sicurezza direttamente da Google LLC.</p>
+        </div>
+
+        <div class="policy-section">
+          <h2>4. Permessi del dispositivo</h2>
+          <p>L'applicazione richiede solo i permessi strettamente necessari:</p>
+          <p style="margin-top: 0.5rem;"><strong>Notifiche e allarmi precisi :</strong> Impiegati localmente per mostrare promemoria del ciclo all'orario prescelto, senza tracciamento o finalità commerciali.</p>
+        </div>
+
+        <div class="disclaimer-box">
+          <h2>⚠️ 5. Disclaimer medico</h2>
+          <p>Aura Cycle è destinata esclusivamente al tracciamento personale e al benessere. Le stime sul periodo fertile e sull'ovulazione sono approssimazioni statistiche e non devono essere utilizzate come metodo contraccettivo. Non sostituiscono il parere o la diagnosi medica.</p>
+        </div>
+
+        <div class="contact-card">
+          <div>
+            <h3>6. Contatto</h3>
+            <p>Per qualsiasi chiarimento in merito a questa informativa, scrivici all'indirizzo :</p>
+          </div>
+          <a href="mailto:soporte@darcomuruapan.com">soporte@darcomuruapan.com</a>
+        </div>
+
+        <!-- ================= SEZIONE: MANUALE UTENTE (ITALIANO) ================= -->
+        <hr class="manual-divider">
+
+        <div id="manual-it" class="manual-header-box">
+          <div class="manual-header-icon">📖</div>
+          <div class="manual-header-text">
+            <h3>Manuale Utente Ufficiale</h3>
+            <p>Guida completa passo dopo passo a tutte le funzionalità di AuraCycle in ordine di utilizzo.</p>
+          </div>
+        </div>
+
+        <!-- 1. CONFIGURAZIONE INIZIALE -->
+        <div class="manual-card">
+          <div class="manual-card-title">
+            <span class="step-number">1</span>
+            <span>Configurazione Iniziale Guidata</span>
+            <span class="badge-pill">Primo Avvio</span>
+          </div>
+          <p>Al primo avvio, l'assistente configura le previsioni sul tuo profilo personale:</p>
+
+          <div class="manual-substep">
+            <h4>Passo 1: Benvenuto e Privacy Locale</h4>
+            <p>Archiviazione <strong>100% locale</strong> sul dispositivo: nessun server cloud, massima sicurezza per i tuoi dati intimi.</p>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Passo 2: Obiettivo Principale</h4>
+            <ul>
+              <li><strong>Monitoraggio del ciclo:</strong> Prevedi le mestruazioni e comprendi il ritmo naturale.</li>
+              <li><strong>Ricerca di gravidanza:</strong> Identifica con precisione giorni fertili e ovulazione.</li>
+              <li><strong>Salute e sintomi:</strong> Monitora umore, energia e variazioni ormonali.</li>
+            </ul>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Passi 3 a 7: Parametri Fisiologici e Prova</h4>
+            <p>Imposta la durata del ciclo (21–45 giorni), durata mestruazioni (3–10 giorni), età (con classificazione automatica della fase biologica), primo giorno dell'ultimo ciclo e attiva la prova gratuita di 7 giorni.</p>
+          </div>
+        </div>
+
+        <!-- 2. SCHERMATA PRINCIPALE -->
+        <div class="manual-card">
+          <div class="manual-card-title">
+            <span class="step-number">2</span>
+            <span>Schermata Principale («Oggi»)</span>
+            <span class="badge-pill">Uso Quotidiano</span>
+          </div>
+          <div class="manual-substep">
+            <h4>Funzioni Quotidiane:</h4>
+            <ul>
+              <li><strong>Ruota del Ciclo Biologico:</strong> Visualizza il giorno e la fase in corso (Mestruale, Follicolare, Ovulazione, Luteale o Modalità Pausa).</li>
+              <li><strong>Previsione Quotidiana:</strong> Conteggio dei giorni alle prossime mestruazioni.</li>
+              <li><strong>Pulsante «Oggi sono iniziate le mestruazioni»:</strong> Riavvia il ciclo e ricalcola all'istante le previsioni.</li>
+              <li><strong>Registrazione Rapida:</strong> Flusso mestruale, sintomi fisici e stato d'animo.</li>
+              <li><strong>Insight Ormonale e Consigli:</strong> Informazioni mediche chiare e calibrate sulla tua età.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 3. CALENDARIO -->
+        <div class="manual-card">
+          <div class="manual-card-title">
+            <span class="step-number">3</span>
+            <span>Calendario e Storico</span>
+            <span class="badge-pill">Panoramica</span>
+          </div>
+          <p>Vista mensile a colori con indicazione delle mestruazioni, finestra fertile e ovulazione, con possibilità di registrare o consultare note su qualunque giorno passato.</p>
+        </div>
+
+        <!-- 4. IMPOSTAZIONI -->
+        <div class="manual-card">
+          <div class="manual-card-title">
+            <span class="step-number">4</span>
+            <span>Impostazioni e Personalizzazione</span>
+            <span class="badge-pill">Configurazione</span>
+          </div>
+          <div class="manual-substep">
+            <h4>Caratteristiche:</h4>
+            <ul>
+              <li><strong>Parametri:</strong> Durata ciclo, durata mestruazioni, età, obiettivo, opzione <em>Cicli Irregolari</em> e <em>Modalità Gravidanza / Pausa</em>.</li>
+              <li><strong>Notifiche:</strong> Promemoria giornaliero, allarmi di fase e pulsante <em>Invia notifica di prova</em>.</li>
+              <li><strong>Abbonamento:</strong> Dettagli e <em>Ripristina acquisti</em> Google Play.</li>
+              <li><strong>Dati e Privacy:</strong> <em>Esporta referto medico</em> per la tua ginecologa ed eliminazione dei dati.</li>
+              <li><strong>Legale e Guida:</strong> Disclaimer medico, Glossario e link a questo <strong>Manuale Utente</strong>.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 5. PORTUGUÊS ================= -->
+      <section id="lang-pt" class="lang-section">
+        <div class="doc-meta">
+          <h2 class="doc-title">POLÍTICA DE PRIVACIDADE DO AURA CYCLE</h2>
+          <span class="update-date">Última atualização: 5 de outubro de 2026</span>
+        </div>
+
+        <!-- JUMP TO MANUAL NAVIGATION -->
+        <div class="quick-jump-nav">
+          <a href="#politica-pt" class="quick-jump-btn">📜 Privacidade e Termos</a>
+          <a href="#manual-pt" class="quick-jump-btn active-sub">📖 Manual do Usuário Oficial</a>
+        </div>
+
+        <div id="politica-pt"></div>
+
+
+        <div class="policy-section">
+          <h2>1. Introdução e Compromisso com a Privacidade</h2>
+          <p>O Aura Cycle ("nós", "o aplicativo") adota um compromisso primordial: seus dados de saúde pertencem apenas a você. Esta Política de Privacidade descreve como suas informações são tratadas ao utilizar nosso aplicativo móvel.</p>
+        </div>
+
+        <div class="policy-section local-highlight">
+          <h2>2. Armazenamento Local de Dados</h2>
+          <p>Todos os dados pessoais e reprodutivos registrados no Aura Cycle — incluindo datas de menstruação, duração do ciclo, sintomas físicos, humor e anotações — são processados e salvos exclusivamente na memória local do seu dispositivo. Não coletamos, compartilhamos, enviamos ou armazenamos suas informações de saúde em servidores externos ou na nuvem.</p>
+        </div>
+
+        <div class="policy-section">
+          <h2>3. Dados de Assinatura e Pagamento</h2>
+          <p>O processamento de assinaturas anuais e períodos de teste gratuito é conduzido inteiramente pela plataforma Google Play Billing. Não coletamos nem temos acesso aos dados do seu cartão bancário ou informações financeiras, que são gerenciadas pela Google LLC de acordo com seus próprios padrões de segurança.</p>
+        </div>
+
+        <div class="policy-section">
+          <h2>4. Permissões do Dispositivo</h2>
+          <p>O aplicativo solicita apenas as permissões indispensáveis para sua utilidade:</p>
+          <p style="margin-top: 0.5rem;"><strong>Notificações e Alarmes Exatos:</strong> Utilizados de maneira local para disparar lembretes sobre seu ciclo no horário definido por você, sem rastreamento para fins publicitários.</p>
+        </div>
+
+        <div class="disclaimer-box">
+          <h2>⚠️ 5. Isenção de Responsabilidade Médica (Disclaimer)</h2>
+          <p>O Aura Cycle é uma ferramenta informativa e de autocuidado. As previsões de fases, ovulação e janela fértil são estimativas algorítmicas e não devem ser utilizadas como método contraceptivo. Este app não substitui o diagnóstico ou a orientação médica ginecológica.</p>
+        </div>
+
+        <div class="contact-card">
+          <div>
+            <h3>6. Contato</h3>
+            <p>Em caso de dúvidas sobre nossa política de privacidade, entre em contato pelo e-mail:</p>
+          </div>
+          <a href="mailto:soporte@darcomuruapan.com">soporte@darcomuruapan.com</a>
+        </div>
+
+        <!-- ================= SEÇÃO: MANUAL DO USUÁRIO (PORTUGUÊS) ================= -->
+        <hr class="manual-divider">
+
+        <div id="manual-pt" class="manual-header-box">
+          <div class="manual-header-icon">📖</div>
+          <div class="manual-header-text">
+            <h3>Manual do Usuário Oficial</h3>
+            <p>Guia completo passo a passo com todas as funcionalidades do AuraCycle em ordem de uso.</p>
+          </div>
+        </div>
+
+        <!-- 1. ASSISTENTE INICIAL -->
+        <div class="manual-card">
+          <div class="manual-card-title">
+            <span class="step-number">1</span>
+            <span>Assistente Inicial de Configuração</span>
+            <span class="badge-pill">Primeiro Uso</span>
+          </div>
+          <p>Ao abrir o app pela primeira vez, o assistente calibra suas previsões conforme o seu corpo:</p>
+
+          <div class="manual-substep">
+            <h4>Passo 1: Boas-vindas e Privacidade Local</h4>
+            <p>Arquitetura <strong>100% no dispositivo</strong>: sem nuvem, seus dados íntimos de saúde ficam salvos e criptografados apenas no seu aparelho.</p>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Passo 2: Objetivo Principal</h4>
+            <ul>
+              <li><strong>Acompanhar o ciclo:</strong> Conheça suas fases e preveja a próxima menstruação.</li>
+              <li><strong>Engravidar:</strong> Identifique com clareza sua janela fértil e dia de ovulação.</li>
+              <li><strong>Monitorar sintomas e saúde:</strong> Acompanhe oscilações hormonais, humor e energia.</li>
+            </ul>
+          </div>
+
+          <div class="manual-substep">
+            <h4>Passos 3 a 7: Duração, Idade e Histórico</h4>
+            <p>Defina a duração média do ciclo (21 a 45 dias), dias de menstruação (3 a 10 dias), sua idade (com identificação da etapa biológica), data da última menstruação e teste grátis de 7 dias.</p>
+          </div>
+        </div>
+
+        <!-- 2. TELA PRINCIPAL -->
+        <div class="manual-card">
+          <div class="manual-card-title">
+            <span class="step-number">2</span>
+            <span>Tela Principal («Hoje»)</span>
+            <span class="badge-pill">Uso Diário</span>
+          </div>
+          <div class="manual-substep">
+            <h4>Recursos Diários:</h4>
+            <ul>
+              <li><strong>Roda do Ciclo Biológico:</strong> Mostra o dia e a fase atual (Menstrual, Folicular, Ovulação / Janela Fértil, Lútea ou Modo Pausa).</li>
+              <li><strong>Previsão Diária:</strong> Contagem regressiva até a próxima menstruação.</li>
+              <li><strong>Botão «Hoje começou minha menstruação»:</strong> Reinicia o ciclo e recalcula imediatamente a média e as previsões.</li>
+              <li><strong>Registro Rápido:</strong> Intensidade do fluxo, sintomas corporais e humor diário.</li>
+              <li><strong>Sabedoria Hormonal e Dicas:</strong> Explicações médicas personalizadas para a sua idade e objetivo.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 3. CALENDÁRIO -->
+        <div class="manual-card">
+          <div class="manual-card-title">
+            <span class="step-number">3</span>
+            <span>Calendário e Histórico</span>
+            <span class="badge-pill">Navegação</span>
+          </div>
+          <p>Visão mensal colorida com distinção entre menstruação, dias férteis e ovulação, permitindo consultar e anotar sintomas de dias anteriores.</p>
+        </div>
+
+        <!-- 4. AJUSTES -->
+        <div class="manual-card">
+          <div class="manual-card-title">
+            <span class="step-number">4</span>
+            <span>Ajustes e Personalização</span>
+            <span class="badge-pill">Configuração</span>
+          </div>
+          <div class="manual-substep">
+            <h4>Configurações Disponíveis:</h4>
+            <ul>
+              <li><strong>Parâmetros do Ciclo:</strong> Ajuste de durações, idade, objetivo, <em>Ciclos Irregulares</em> e <em>Modo Gravidez / Pausa</em>.</li>
+              <li><strong>Notificações:</strong> Lembrete diário personalizável, alarmes de fases e botão <em>Enviar notificação de teste</em>.</li>
+              <li><strong>Assinatura:</strong> Status e botão <em>Restaurar compras</em> com o Google Play.</li>
+              <li><strong>Dados e Privacidade:</strong> <em>Exportar relatório médico</em> para seu médico e exclusão definitiva dos dados.</li>
+              <li><strong>Legal e Ajuda:</strong> Isenção de responsabilidade médica, Glossário Clínico e link para este <strong>Manual do Usuário</strong>.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      &copy; 2026 Aura Cycle • Todos los derechos reservados • Desarrollado con arquitectura Local-First
+    </footer>
+  </div>
+
+  <script>
+    function switchLang(lang) {
+      // Hide all sections
+      document.querySelectorAll('.lang-section').forEach(sec => sec.classList.remove('active'));
+      // Deselect all buttons
+      document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+
+      // Show selected section
+      const activeSection = document.getElementById('lang-' + lang);
+      if (activeSection) {
+        activeSection.classList.add('active');
+      }
+
+      // Activate clicked button
+      const clickedBtn = Array.from(document.querySelectorAll('.tab-btn')).find(b => b.getAttribute('onclick').includes(lang));
+      if (clickedBtn) {
+        clickedBtn.classList.add('active');
+      }
+    }
+  </script>
+</body>
+</html>
 
